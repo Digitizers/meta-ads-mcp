@@ -192,7 +192,7 @@ The CI checks:
 - **OpenClaw:** https://openclaw.ai
 - **Meta Ads Manager:** https://business.facebook.com/adsmanager
 - **Meta Events Manager:** https://business.facebook.com/events_manager
-- **Digitizer:** https://www.digitizer.studio
+- **Digitizer:** [Meta Ads MCP: connecting campaigns, website and sales](https://www.digitizer.studio/meta-ads-mcp/)
 
 ## License
 
